@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Workout program form page" />
+			<Item Name="LocalizableStrings.AddGamesButton_caption.Value" Value="Add workout sessions" />
+			<Item Name="LocalizableStrings.GridDetailExportDataBtn_caption.Value" Value="Export to Excel" />
+			<Item Name="LocalizableStrings.GridDetailImportDataBtn_caption.Value" Value="Data import" />
+			<Item Name="LocalizableStrings.TabContainer_pj2pu4v_caption.Value" Value="Workout sessions" />
+			<Item Name="LocalizableStrings.WorkoutSessionsDetailExpansionPanel_title.Value" Value="Workout sessions" />
+			<Item Name="LocalizableStrings.WorkoutSessionsGridDetailAddBtn_caption.Value" Value="New" />
+			<Item Name="LocalizableStrings.WorkoutSessionsGridDetailRefreshBtn_caption.Value" Value="Refresh" />
+			<Item Name="LocalizableStrings.WorkoutSessionsGridDetailSearchFilter_placeholder.Value" Value="Search" />
+			<Item Name="LocalizableStrings.WorkoutSessionsGridDetailSettingsBtn_caption.Value" Value="Actions" />
+			<Item Name="LocalizableStrings.addRecord_cjx6cr7_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_x40tmh3_caption.Value" Value="Add new" />
+		</Items>
+	</Group>
+</Resources>

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Тренувальні сесії" />
+			<Item Name="Columns.UsrNumParticipants.Caption" Value="Кількість учасників" />
+			<Item Name="Columns.UsrPrice.Caption" Value="Ціна" />
+			<Item Name="Columns.UsrSessionStatus.Caption" Value="Статус сесії" />
+			<Item Name="Columns.UsrTrainer.Caption" Value="Тренер" />
+			<Item Name="Columns.UsrWorkoutDate.Caption" Value="Дата тренування" />
+			<Item Name="Columns.UsrWorkoutProgram.Caption" Value="Програми тренувань" />
+		</Items>
+	</Group>
+</Resources>

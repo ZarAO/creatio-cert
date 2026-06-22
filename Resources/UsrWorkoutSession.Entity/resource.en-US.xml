@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Workout session" />
+			<Item Name="Columns.UsrNumParticipants.Caption" Value="Number of participants" />
+			<Item Name="Columns.UsrPrice.Caption" Value="Price" />
+			<Item Name="Columns.UsrSessionStatus.Caption" Value="Session status" />
+			<Item Name="Columns.UsrTrainer.Caption" Value="Trainer" />
+			<Item Name="Columns.UsrWorkoutDate.Caption" Value="Workout date" />
+			<Item Name="Columns.UsrWorkoutProgram.Caption" Value="Workout program" />
+		</Items>
+	</Group>
+</Resources>

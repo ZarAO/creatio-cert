@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "9ad0bdf1-e9ff-4f81-bb29-7740fc2db096",
+    "Name": "UsrWorkoutProgram",
+    "ModifiedOnUtc": "\/Date(1782150679001)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Workout program"
+  }
+}

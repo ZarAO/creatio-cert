@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Workout session mini page" />
+			<Item Name="LocalizableStrings.UsrWorkoutSessionDS_UsrNumParticipants.Value" Value="Number of participants" />
+			<Item Name="LocalizableStrings.UsrWorkoutSessionDS_UsrPrice_3kwxbg1.Value" Value="Price" />
+			<Item Name="LocalizableStrings.UsrWorkoutSessionDS_UsrSessionStatus_xux3053.Value" Value="Session status" />
+			<Item Name="LocalizableStrings.UsrWorkoutSessionDS_UsrTrainer_tphx2of.Value" Value="Trainer" />
+			<Item Name="LocalizableStrings.UsrWorkoutSessionDS_UsrWorkoutDate_qsixnmo.Value" Value="Workout date" />
+			<Item Name="LocalizableStrings.addRecord_npkcadg_caption.Value" Value="Add new" />
+			<Item Name="LocalizableStrings.addRecord_rt50qqm_caption.Value" Value="Add new" />
+		</Items>
+	</Group>
+</Resources>

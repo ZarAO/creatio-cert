@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="uk-UA">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Програми тренувань" />
+			<Item Name="Columns.UsrActive.Caption" Value="Активний" />
+			<Item Name="Columns.UsrCode.Caption" Value="Код" />
+			<Item Name="Columns.UsrNotes.Caption" Value="Нотатки" />
+			<Item Name="Columns.UsrOwner.Caption" Value="Власник" />
+			<Item Name="Columns.UsrTitle.Caption" Value="Назва" />
+			<Item Name="Columns.UsrWorkoutFrequency.Caption" Value="Частота тренувань" />
+		</Items>
+	</Group>
+</Resources>

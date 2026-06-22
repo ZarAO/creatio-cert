@@ -1,0 +1,8 @@
+<Project>
+	<ItemGroup Label="Entity Files" Condition="'$(PkgPath)' != ''">
+		<Compile Include="$(PkgPath)/UsrWorkoutPrograms/Schemas/UsrSessionStatus/UsrSessionStatus.cs" Condition="Exists('$(PkgPath)/UsrWorkoutPrograms/Schemas/UsrSessionStatus/UsrSessionStatus.cs')" />
+		<Compile Include="$(PkgPath)/UsrWorkoutPrograms/Schemas/UsrWorkoutFrequency/UsrWorkoutFrequency.cs" Condition="Exists('$(PkgPath)/UsrWorkoutPrograms/Schemas/UsrWorkoutFrequency/UsrWorkoutFrequency.cs')" />
+		<Compile Include="$(PkgPath)/UsrWorkoutPrograms/Schemas/UsrWorkoutProgram/UsrWorkoutProgram.cs" Condition="Exists('$(PkgPath)/UsrWorkoutPrograms/Schemas/UsrWorkoutProgram/UsrWorkoutProgram.cs')" />
+		<Compile Include="$(PkgPath)/UsrWorkoutPrograms/Schemas/UsrWorkoutSession/UsrWorkoutSession.cs" Condition="Exists('$(PkgPath)/UsrWorkoutPrograms/Schemas/UsrWorkoutSession/UsrWorkoutSession.cs')" />
+	</ItemGroup>
+</Project>

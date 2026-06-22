@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "f0561fae-3fd2-46f2-bcd1-a56e41be3310",
+    "Name": "UsrWorkoutProgramBusinessRule",
+    "ModifiedOnUtc": "\/Date(1781688154001)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Workout program (Business rules)",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "383bf917-857f-4bd0-9707-80e0fcba23a8",
+    "Name": "UsrWorkoutProgramRelatedPage",
+    "ModifiedOnUtc": "\/Date(1781682022001)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Workout program (Page settings)",
+    "DependsOn": []
+  }
+}

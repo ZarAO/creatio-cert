@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "428c285b-702f-4757-80ff-d42ff90c089d",
+    "Name": "UsrWorkoutSessionMiniPage",
+    "ModifiedOnUtc": "\/Date(1781693011001)\/",
+    "Parent": {
+      "UId": "ecdcc8ff-272c-4957-9381-7d74ce17e140",
+      "Name": "BaseMiniPageTemplate"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Workout session mini page"
+  }
+}

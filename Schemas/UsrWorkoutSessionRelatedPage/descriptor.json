@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "54169b63-f484-42d8-a717-c4329d37ea75",
+    "Name": "UsrWorkoutSessionRelatedPage",
+    "ModifiedOnUtc": "\/Date(1781693126001)\/",
+    "ManagerName": "AddonSchemaManager",
+    "Caption": "Workout session (Page settings)",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,82 @@
+﻿{
+	"info": {
+		"_postman_id": "d9bad17c-c1ef-4f06-915b-f0165393223d",
+		"name": "Creatio Cert",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "17106301"
+	},
+	"item": [
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"UserName\" : \"Supervisor\",\r\n    \"UserPassword\" : \"Supervisor1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:9999/ServiceModel/AuthService.svc/Login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "9999",
+					"path": [
+						"ServiceModel",
+						"AuthService.svc",
+						"Login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Get Planned Sessions Total Price",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "BPMCSRF",
+						"value": "lQMlClZVH27FnICH1ouJDu",
+						"type": "text"
+					},
+					{
+						"key": ".ASPXAUTH",
+						"value": "92A919384A8CADA1EF5C35930BE5C7C8C5FD830B55E859B7AC91CE88ABC2811D58EB23144AD34C5424CFD3CDA6D2281FCC0140FC169C0F1FDC71B4B8BCF3125DB716193A2791A38B77C45C0979DC5D0220026168B6C9FE3C87F25F54C8F3372E9EE1A84A7812892369BB451CDBAF04DCB221992F802930BF7DE55EC988097669DD1AA30813732DB10D6CF1BAF50FE45C0224B807B0E1D2367DBABD7A0560BABD913FF94C1EBC4B868EB2EF82966F8CA63339E8AD6C62C23F6C2DB2C9814CEE6B752B0AD93987AE867954724F8F0A0243CC1F29315A33DF9940EF4A70486D6C374CF510F9879EDE5C8055712D60A568406D68A0EC5D41D271B8E3DF478E5F572DBF9DDBD5B2A6D803C65457752BAA35B273A84B382E0E597874FC1FE3FF04E7CB82586D2F45C5A8196292BF01F93CFE561E1A228ECCC8BD0A296F61EC420B48AC9E52534846A170EF00EDBC82EECC99B588B72B2D9E13550482FE414A26A27D2A7D4D9F8A90522D17D858241895CA3C69587D1BB4B2997D59FE58B53F550A22FB1B225AC1D6884E3585F8B5F0F63382AF6FA27BEE91C1F7A620722EFD24800BF87029C7AA6082606637BF5C9C18CA7E7C9649CE16152DBD65BB2F872191D1279A93F66B822FA18CEE1ED6D7A572DBA579C401471509A4B9EC171D5843F71DF8D7B4DF059BA5826037C441018DD9171D749D65765B75BBACFFCCA9A3CD41B4132DB3AA7C15010A391C2C937281F0966AD837377AFF77AF01F26C6DA30E84B216279BF847ED621A38B605F9A16B15F617A0EEAB94287227BE9EF3323ED3D0775A989E33AE9D",
+						"type": "text"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"workoutProgramCode\": \"code-1\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:9999/0/rest/UsrWorkoutSessionPriceWebService/GetPlannedSessionsTotalPrice",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "9999",
+					"path": [
+						"0",
+						"rest",
+						"UsrWorkoutSessionPriceWebService",
+						"GetPlannedSessionsTotalPrice"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "3244ef3f-ef0c-4fd3-b7fd-97cac593f48f",
+    "Name": "UsrAddWorkoutSessionsProcess",
+    "ModifiedOnUtc": "\/Date(1781815332001)\/",
+    "ManagerName": "ProcessSchemaManager",
+    "Caption": "Add Workout Sessions Process",
+    "DependsOn": []
+  }
+}
